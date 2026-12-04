@@ -325,7 +325,7 @@ button, input, select, textarea{ font-family: inherit; font-size: inherit; color
     display: flex;
     align-items: flex-end;
     padding: clamp(2.5rem, 6vw, 4.5rem) var(--pad);
-    background-image: url(https://storage.armonixms.com/img/moni.png);
+    background-image: url(https://storage.armonixms.com/prod/img/moni.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
