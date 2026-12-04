@@ -276,6 +276,20 @@ button, input, select, textarea{ font-family: inherit; font-size: inherit; color
     font-weight: 700;
     opacity: 0.8;
 }
+.service-media{
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    max-height: 420px;
+    align-self: stretch;
+    object-fit: cover;
+}
+/* image on the left: round only the left corners */
+.service-media:first-child{ border-radius: 10px 0 0 10px; }
+/* image on the right: round only the right corners */
+.service-media:last-child{ border-radius: 0 10px 10px 0; }
+
 .service-card h3{ font-size: clamp(1.85rem, 3.1vw, 2.6rem); line-height: 1.1; }
 .service-card p{ color: rgba(255,255,255,0.84); max-width: 46ch; line-height: 1.65; }
 .service-card .link-arrow{ color: var(--gold); }
@@ -311,7 +325,7 @@ button, input, select, textarea{ font-family: inherit; font-size: inherit; color
     display: flex;
     align-items: flex-end;
     padding: clamp(2.5rem, 6vw, 4.5rem) var(--pad);
-    background-image: url(https://storage.armonixms.com/img/encuentra.jpg);
+    background-image: url(https://storage.armonixms.com/img/moni.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -464,7 +478,15 @@ button, input, select, textarea{ font-family: inherit; font-size: inherit; color
     .para-artistas{ gap: 20px; }
     .para-media{ min-height: 260px; max-width: 90%; }
     .service-card{ grid-template-columns: 1fr; }
-    .service-media{ min-height: 200px; order: -1; }
+    .service-media,
+    .service-media:first-child,
+    .service-media:last-child{
+        order: -1;
+        height: auto;
+        min-height: 200px;
+        aspect-ratio: 16 / 9;
+        border-radius: 10px 10px 0 0;
+    }
     .bio-section{ grid-template-columns: 1fr; }
     .bio-media{ min-height: 240px; }
     .notes-grid{ grid-template-columns: repeat(2, 1fr); }
